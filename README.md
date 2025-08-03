@@ -1,4 +1,4 @@
-# Java Calculator
+#  Calculator
 
 A simple calculator built using Java for performing basic arithmetic operations such as addition, subtraction, multiplication, and division.
 
